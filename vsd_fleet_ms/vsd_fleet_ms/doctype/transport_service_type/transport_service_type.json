@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "autoname": "field:service_name",
+ "creation": "2026-03-22 15:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "service_name",
+  "base_price",
+  "base_distance",
+  "price_per_km",
+  "price_per_minute",
+  "column_break_1",
+  "max_weight",
+  "is_default",
+  "is_active",
+  "icon"
+ ],
+ "fields": [
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "label": "Service Name",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "base_price",
+   "fieldtype": "Currency",
+   "label": "Base Price",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "base_distance",
+   "fieldtype": "Float",
+   "label": "Base Distance (km)",
+   "default": "0",
+   "description": "Distance included in base price"
+  },
+  {
+   "fieldname": "price_per_km",
+   "fieldtype": "Currency",
+   "label": "Price Per KM",
+   "description": "Beyond base distance"
+  },
+  {
+   "fieldname": "price_per_minute",
+   "fieldtype": "Currency",
+   "label": "Price Per Minute",
+   "description": "Time-based pricing component"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "max_weight",
+   "fieldtype": "Float",
+   "label": "Max Weight (kg)"
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "label": "Is Default"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": "1"
+  },
+  {
+   "fieldname": "icon",
+   "fieldtype": "Attach Image",
+   "label": "Icon"
+  }
+ ],
+ "modified": "2026-03-22 15:00:00",
+ "module": "VSD Fleet MS",
+ "name": "Transport Service Type",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "title_field": "service_name",
+ "track_changes": 1
+}

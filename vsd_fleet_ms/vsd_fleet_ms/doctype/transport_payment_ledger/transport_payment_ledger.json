@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2026-03-22 15:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "trip",
+  "customer",
+  "total_amount",
+  "section_break_payment",
+  "card_payment",
+  "cash_payment",
+  "credit_applied",
+  "column_break_2",
+  "promo_discount",
+  "promo_code",
+  "payment_mode",
+  "section_break_status",
+  "is_paid",
+  "transfer_to_driver"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "TPL-.YYYY.-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "trip",
+   "fieldtype": "Link",
+   "label": "Trip",
+   "options": "Trips",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "section_break_payment",
+   "fieldtype": "Section Break",
+   "label": "Payment Breakdown"
+  },
+  {
+   "fieldname": "card_payment",
+   "fieldtype": "Currency",
+   "label": "Card Payment"
+  },
+  {
+   "fieldname": "cash_payment",
+   "fieldtype": "Currency",
+   "label": "Cash Payment"
+  },
+  {
+   "fieldname": "credit_applied",
+   "fieldtype": "Currency",
+   "label": "Credit Applied"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "promo_discount",
+   "fieldtype": "Currency",
+   "label": "Promo Discount"
+  },
+  {
+   "fieldname": "promo_code",
+   "fieldtype": "Link",
+   "label": "Promo Code",
+   "options": "Transport Promo Code"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Select",
+   "label": "Payment Mode",
+   "options": "Card\nCash\nCredit\nMixed",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "section_break_status",
+   "fieldtype": "Section Break",
+   "label": "Transfer"
+  },
+  {
+   "fieldname": "is_paid",
+   "fieldtype": "Check",
+   "label": "Is Paid"
+  },
+  {
+   "fieldname": "transfer_to_driver",
+   "fieldtype": "Currency",
+   "label": "Transfer To Driver"
+  }
+ ],
+ "modified": "2026-03-22 15:00:00",
+ "module": "VSD Fleet MS",
+ "name": "Transport Payment Ledger",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Fleet Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "title_field": "trip",
+ "track_changes": 1
+}
